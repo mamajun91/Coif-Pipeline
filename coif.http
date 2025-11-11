@@ -1,0 +1,29 @@
+### Get all coiffeurs
+GET http://localhost:5085/api/coiffeurs
+
+### Get a coiffeur by ID
+GET http://localhost:5085/api/coiffeurs/1
+
+
+### Create a new coiffeur
+POST http://localhost:5085/api/coiffeurs
+Content-Type: application/json
+
+{
+    "name": "Charlie",
+    "specialty": "Styling",
+    "contactNumber": "555-123-4567"
+}
+
+### Update an existing coiffeur
+PUT http://localhost:5085/api/coiffeurs/1
+Content-Type: application/json
+
+{
+    "name": "Ali",
+    "specialty": "Color",
+    "contactNumber": "123-456-6789"
+}
+
+### Delete a coiffeur
+DELETE http://localhost:5085/api/coiffeurs/1

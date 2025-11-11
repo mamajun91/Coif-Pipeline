@@ -1,0 +1,35 @@
+# Build / IDE
+bin/
+obj/
+publish/
+.vs/
+.idea/
+.vscode/
+
+# User-specific
+*.user
+*.suo
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# EF Core
+Migrations/
+*.db
+*.sqlite
+
+# Docker volumes
+docker-data/
+pgdata/
+postgres-data/
+
+# Local config
+appsettings.Development.json
+.env
+
+# Cache
+__pycache__/
+node_modules/
+
