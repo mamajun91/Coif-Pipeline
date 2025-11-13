@@ -28,9 +28,9 @@ services:
     ports:
       - "8081:8080"
     volumes:
-      - ./publish:/app         # ton app publiée
+      - ./publish:/app         #  app publiée
     working_dir: /app
-    command: ["dotnet", "coif.dll"]   # le nom exact de ta DLL
+    command: ["dotnet", "coif.dll"]   # le nom exact de la DLL
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
       - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=mydb;Username=myuser;Password=mypassword
